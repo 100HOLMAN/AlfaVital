@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, MessageCircle, ArrowUp, Share2 } from 'lucide-react';
-import logoImg from '../../assets/LOGO - version principal.png';
+import logoImg from '../../assets/logo-main.png';
 
 export default function Footer() {
   const scrollToTop = () => {

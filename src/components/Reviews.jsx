@@ -9,7 +9,7 @@ import {
   Quote
 } from 'lucide-react';
 
-export default function Resenas() {
+export default function Reviews() {
   const googleReviewUrl = "https://www.google.com/search?q=Alfavita+fisioterapia&sca_esv=ef077541c5552d65&sxsrf=APpeQntXDSp8aFJi5x3rJP3fAgVP55JFgA%3A1787931447101&ei=N6uRapveBceHwbkP8cidsQk&ved=0ahUKEwjb1aXW08OWAxXHQzABHXFkJ5YQ4dUDCBA&uact=5&oq=Alfavita+fisioterapia&gs_lp=Egxnd3Mtd2l6LXNlcnAiFUFsZmF2aXRhIGZpc2lvdGVyYXBpYTIFECEYoAEyBRAhGKABSLchUIgIWIAgcAF4AJABAJgB7AGgAf0RqgEFMC44LjW4AQPIAQD4AQGYAg2gAtoRwgIKEAAYRxjWBBiwA8ICDRAAGIAEGIoFGEMYsAPCAg4QABjkAhjWBBiwA9gBAcICFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBwgIFEAAYgATCAgYQABgWGB7CAggQABiABBiiBMICBRAAGO8FmAMAiAYBkAYTugYGCAEQARgJkgcFMS42LjagB6EysgcFMC42Lja4B9QRwgcFMC42LjfIByyACAE&sclient=gws-wiz-serp#lrd=0x8e3f856ade8daaf9:0x540e0477f81b45d0,3,,,,";
 
   // Reseñas reales extraídas de la ficha de Google Business Profile (Fisioterapia Alfa Vital)

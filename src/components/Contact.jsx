@@ -11,7 +11,7 @@ import {
   MapPin
 } from 'lucide-react';
 
-export default function Contacto() {
+export default function Contact() {
   const contactChannels = [
     {
       id: 'whatsapp',
@@ -145,10 +145,16 @@ export default function Contacto() {
               <span className="font-mono text-ink-primary font-medium">fisioalfavital@gmail.com</span>
             </div>
             <span className="hidden sm:inline text-surface-muted">|</span>
-            <div className="flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-focus-dark" />
-              <span>Atención en Consultorio & Domicilio</span>
-            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Carrera+104a+%2376-19+Bogot%C3%A1+Barrio+Garces+Navas"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 hover:text-ink-primary transition-colors group"
+              title="Abrir ubicación en Google Maps"
+            >
+              <MapPin className="w-4 h-4 text-focus-dark group-hover:scale-110 transition-transform flex-shrink-0" />
+              <span className="hover:underline">Carrera 104a #76-19 Bogotá - Barrio Garces Navas</span>
+            </a>
           </div>
 
           <span className="text-xs font-mono text-ink-muted">

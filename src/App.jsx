@@ -5,9 +5,9 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import ServiceDetail from './components/ServiceDetail';
 import About from './components/About';
-import PorQueElegirnos from './components/PorQueElegirnos';
-import Resenas from './components/Resenas';
-import Contacto from './components/Contacto';
+import WhyUs from './components/WhyUs';
+import Reviews from './components/Reviews';
+import Contact from './components/Contact';
 
 export default function App() {
   const [selectedService, setSelectedService] = useState(null);
@@ -55,13 +55,13 @@ export default function App() {
             <Services onSelectService={handleSelectService} />
 
             {/* Sección Por Qué Elegirnos (Claro) */}
-            <PorQueElegirnos />
+            <WhyUs />
 
             {/* Sección de Reseñas de Google (Oscuro) */}
-            <Resenas />
+            <Reviews />
 
             {/* Sección de Canales de Contacto Directo (Claro) */}
-            <Contacto />
+            <Contact />
           </>
         )}
       </main>

@@ -12,7 +12,7 @@ import {
   Gift
 } from 'lucide-react';
 
-export default function PorQueElegirnos() {
+export default function WhyUs() {
   const features = [
     {
       icon: UserCheck,
@@ -124,7 +124,7 @@ export default function PorQueElegirnos() {
               ¿Listo para empezar tu recuperación?
             </h3>
             <p className="text-sm md:text-base text-ink-secondary leading-relaxed">
-              Agenda tu primera valoración gratuita hoy mismo y da el primer paso hacia una vida sin dolor.
+              Agenda tu primera valoración hoy mismo y da el primer paso hacia una vida sin dolor.
             </p>
           </div>
 

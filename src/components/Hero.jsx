@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Calendar, ArrowRight, ShieldCheck, Home, Clock, CheckCircle2 } from 'lucide-react';
+import { Calendar, ArrowRight, ShieldCheck, Home, Clock, CheckCircle2, Award, Sparkles, BadgeCheck } from 'lucide-react';
 import heroImg from '../assets/hero-img.jpg';
+import heroTreatmentImg from '../assets/hero-treatment.png';
 
 export default function Hero() {
   return (
@@ -113,7 +114,7 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* Columna derecha: Imagen principal con marco de estilo nórdico */}
+          {/* Columna derecha: Imagen principal de la profesional con marco de estilo nórdico y credenciales */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -124,19 +125,40 @@ export default function Hero() {
               {/* Forma de fondo decorativa suave */}
               <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-brand-blue/20 via-brand-cyan/20 to-transparent blur-xl opacity-70" />
               
-              <div className="relative rounded-2xl overflow-hidden border border-surface-muted shadow-2xl bg-surface-light">
+              <div className="relative rounded-2xl overflow-hidden border border-surface-muted shadow-2xl bg-surface-light group">
                 <img
-                  src={heroImg}
-                  alt="Instalaciones AlfaVital Fisioterapia"
-                  className="w-full h-[400px] lg:h-[480px] object-cover object-center transform hover:scale-105 transition-transform duration-700 ease-out"
+                  src={heroTreatmentImg}
+                  alt="Nuestra Especialista en Fisioterapia AlfaVital"
+                  className="w-full h-[460px] lg:h-[520px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
                 
-                {/* Etiqueta flotante de destacamiento */}
-                <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-surface-light/90 backdrop-blur-md border border-surface-muted shadow-lg flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-brand-cyan flex-shrink-0" />
-                  <span className="text-xs font-medium text-ink-primary">
-                    Pacientes satisfechos con resultados reales
-                  </span>
+                {/* Tarjeta Flotante de Credenciales & Especialista (Card UI) */}
+                <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 p-4 rounded-xl bg-surface-light/95 backdrop-blur-md border border-surface-muted shadow-2xl space-y-3">
+                  {/* Etiqueta Superior (Badge) & Titular */}
+                  <div className="space-y-1.5">
+                    <h3 className="text-sm sm:text-base font-bold text-ink-primary tracking-tight leading-snug">
+                      Ft. Andrea Alfonso
+                    </h3>
+
+                    <p className="text-xs text-ink-secondary leading-relaxed">
+                      Fisioterapeuta enfocada en la atención integral y rehabilitación biomecánica, dedicada con pasión a la recuperación funcional de cada paciente.
+                    </p>
+                  </div>
+
+                  {/* Ficha Resumen de Credenciales Clave */}
+                  <div className="pt-2.5 border-t border-surface-muted/70 space-y-1.5 text-xs font-sans">
+                    <div className="flex items-center gap-2 text-ink-primary font-semibold">
+                      <Award className="w-4 h-4 text-focus-dark flex-shrink-0" />
+                      <span>Fisioterapeuta - Universidad de Boyacá</span>
+                    </div>
+
+                    <div className="flex items-center justify-between gap-2 pt-0.5">
+                      <div className="flex items-center gap-2 text-ink-secondary text-[11px]">
+                        <Clock className="w-3.5 h-3.5 text-focus-dark flex-shrink-0" />
+                        <span>+5 años de experiencia en Fisioterapia</span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

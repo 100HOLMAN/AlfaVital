@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Calendar } from 'lucide-react';
-import logoImg from '../../assets/LOGO - version principal.png';
+import logoImg from '../../assets/logo-main.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
