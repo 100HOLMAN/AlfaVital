@@ -1,6 +1,6 @@
 # AlfaVital - Sitio Web de Fisioterapia & Rehabilitación
 
-Sitio web oficial de **AlfaVital**, consultorio especializado en fisioterapia, manejo del dolor y rehabilitación funcional. Diseñado bajo una estética **Nórdico-Minimalista**, ofrece una experiencia visual limpia, serena y profesional para los pacientes.
+Sitio web oficial de **AlfaVital**, consultorio especializado en fisioterapia, manejo del dolor y rehabilitación funcional. Diseñado bajo una estética **Nórdico-Minimalista**, pagina enfocada en exhibir a potenciales pacientes todos los servicios ofrecidos por AlfaVital.
 
 ---
 
