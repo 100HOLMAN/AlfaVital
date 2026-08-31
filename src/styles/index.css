@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-ink-primary font-sans antialiased selection:bg-focus selection:text-ink-primary;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans tracking-tight font-semibold text-ink-primary;
+  }
+
+  code, pre {
+    @apply font-mono;
+  }
+}
+
+/* Efectos de resplandor ambiental dinámico (Luces Tenues) */
+.ambient-glow-warm {
+  background: radial-gradient(circle, rgba(235, 172, 112, 0.18) 0%, rgba(251, 247, 239, 0) 70%);
+}
+
+.ambient-glow-cool {
+  background: radial-gradient(circle, rgba(215, 226, 238, 0.35) 0%, rgba(251, 247, 239, 0) 70%);
+}
+
+/* Cristalismo Estilo Nórdico & Tarjetas Suaves */
+.nordic-card {
+  @apply bg-surface-light/80 backdrop-blur-md border border-surface-muted/60 rounded-nordic transition-all duration-300 shadow-soft-elevation;
+}
+
+.nordic-card:hover {
+  @apply border-focus/80 shadow-glow-focus -translate-y-0.5;
+}
