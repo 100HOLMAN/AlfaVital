@@ -27,7 +27,7 @@ export const servicesData = [
       'Reeducación postural personalizada'
     ],
     fullDetail: {
-      subtitle: 'Tratamiento focalizado para recuperar tu calidad de vida sin molestias.',
+      subtitle: 'Tratamiento focalizado para recuperar tu calidad de vida.',
       intro: 'El dolor agudo y crónico limita tu día a día. Nuestro programa combina agentes físicos, terapia manual avanzada y ejercicio terapéutico controlado para desactivar los puntos gatillo y rehabilitar el tejido afectado.',
       process: [
         { step: '01', title: 'Valoración Dolorosa', desc: 'Mapeo de zonas de dolor y test de movilidad articular.' },

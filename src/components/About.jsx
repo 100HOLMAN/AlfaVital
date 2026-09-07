@@ -12,7 +12,7 @@ export default function About() {
     },
     {
       icon: Target,
-      title: 'Evaluación Biomecánica Precisa',
+      title: 'Evaluación Biomecánica',
       description: 'Analizamos las causas raíz de la disfunción muscular y articular mediante pruebas de movilidad, balance muscular y alineación postural.',
       badge: 'Diagnóstico Clínico'
     },
@@ -40,7 +40,7 @@ export default function About() {
             Pasión por la Rehabilitación Terapéutica
           </h2>
           <p className="text-sm md:text-base text-ink-secondary leading-relaxed">
-            En AlfaVital combinamos ciencia biomecánica, calidez humana y una atmósfera escandinava orientada a tu bienestar y rápida recuperación.
+            En AlfaVital combinamos ciencia biomecánica, calidez humana orientada a tu bienestar y rápida recuperación.
           </p>
         </div>
 

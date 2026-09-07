@@ -22,8 +22,8 @@ export default function WhyUs() {
     },
     {
       icon: Clock,
-      title: 'Flexibilidad de Horarios',
-      description: 'Agenda tus sesiones según tu disponibilidad diaria. Nos adaptamos a tu ritmo de vida para no interrumpir tu rutina.',
+      title: 'Agendamiento a tu medida',
+      description: 'Reserva tus sesiones eligiendo entre nuestros horarios disponibles. Encontrada el espacio ideal que mejor se adapte a tu rutina.',
       badge: 'Gestión de Tiempo'
     },
     {
@@ -35,7 +35,7 @@ export default function WhyUs() {
     {
       icon: Home,
       title: 'Comodidad en tu Hogar',
-      description: 'Si prefieres evitar desplazamientos, llevamos toda la atención profesional y camilla especializada directamente a tu residencia.',
+      description: 'Si prefieres evitar desplazamientos, llevamos toda la atención directamente a tu residencia.',
       badge: 'Atención a Domicilio'
     },
     {

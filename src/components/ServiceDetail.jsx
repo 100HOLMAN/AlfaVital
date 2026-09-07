@@ -39,7 +39,7 @@ export default function ServiceDetail({ service, onBack }) {
         <div className="absolute -top-10 -right-10 w-72 h-72 ambient-glow-warm pointer-events-none rounded-full blur-2xl -z-0" />
 
         <div className="relative z-10 max-w-4xl">
-          {/* Encabezado con etiqueta e ícono */}
+          {/* Encabezado con etiqueta e icono */}
           <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
             <div className="flex items-center gap-3">
               <div className="w-14 h-14 rounded-nordic bg-focus/50 border border-focus-dark flex items-center justify-center text-ink-primary">
@@ -80,7 +80,7 @@ export default function ServiceDetail({ service, onBack }) {
           <div className="mb-10">
             <h3 className="text-lg font-semibold text-ink-primary mb-4 flex items-center gap-2">
               <Sparkles className="w-4 h-4 text-focus-dark" />
-              <span>Procedimiento & Fases del Tratamiento</span>
+              <span>Procedimiento y Fases del Tratamiento</span>
             </h3>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
