@@ -8,6 +8,7 @@ import About from './components/About';
 import WhyUs from './components/WhyUs';
 import Reviews from './components/Reviews';
 import Contact from './components/Contact';
+import WhatsAppFloat from './components/layout/WhatsAppFloat';
 
 export default function App() {
   const [selectedService, setSelectedService] = useState(null);
@@ -66,6 +67,7 @@ export default function App() {
         )}
       </main>
 
+        <WhatsAppFloat/>
       {/* Pie de página global */}
       <Footer />
     </div>

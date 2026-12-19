@@ -132,14 +132,6 @@ export default function ServiceDetail({ service, onBack }) {
               <MessageCircle className="w-4 h-4 text-ink-primary" />
               <span>Consultar por WhatsApp</span>
             </a>
-            <a
-              href="#contact"
-              onClick={onBack}
-              className="w-full sm:w-auto px-6 py-3 bg-surface-light border border-surface-muted text-ink-primary font-semibold text-sm rounded-lg hover:bg-surface-dark transition-all flex items-center justify-center gap-2"
-            >
-              <Calendar className="w-4 h-4 text-ink-secondary" />
-              <span>Agendar en Formulario</span>
-            </a>
           </div>
         </div>
       </div>
