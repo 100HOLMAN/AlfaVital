@@ -1,14 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
+<head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="icon" type="image/png" href="/logo-main.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AlfaVital - Consultorio de Fisioterapia & Bienestar</title>
-    <meta name="description" content="Consultorio de fisioterapia especializada. Enfoque Nordic-Minimalist para tu rehabilitación, salud corporal y bienestar físico." />
-  </head>
-  <body class="bg-surface text-ink-primary font-sans antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+    <title>AlfaVital - Consultorio de Fisioterapia &amp; Bienestar</title>
+    <meta
+            name="description"
+            content="Consultorio de fisioterapia especializada en Bogotá. Valoración profesional, rehabilitación integral, manejo del dolor y recuperación física personalizada."
+    />
+    <meta property="og:site_name" content="AlfaVital" />
+    <meta property="og:title" content="AlfaVital - Consultorio de Fisioterapia &amp; Bienestar" />
+    <meta
+            property="og:description"
+            content="Tratamientos fisioterapéuticos personalizados para restaurar tu movilidad, aliviar el dolor y mejorar tu calidad de vida."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alfa-vital.vercel.app/" />
+    <meta property="og:image" content="https://alfa-vital.vercel.app/logo-main.png" />
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "name": "AlfaVital",
+                    "alternateName": "AlfaVital Fisioterapia",
+                    "url": "https://alfa-vital.vercel.app/"
+                },
+                {
+                    "@type": "MedicalClinic",
+                    "name": "AlfaVital - Consultorio de Fisioterapia & Bienestar",
+                    "url": "https://alfa-vital.vercel.app/",
+                    "image": "https://alfa-vital.vercel.app/logo-main.png",
+                    "telephone": "+573102386802",
+                    "medicalSpecialty": "PhysicalTherapy",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Cra. 104a #76 -1 9",
+                        "addressLocality": "Bogotá",
+                        "addressCountry": "CO"
+                    }
+                }
+            ]
+        }
+    </script>
+</head>
+<body class="bg-surface text-ink-primary font-sans antialiased">
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
 </html>
