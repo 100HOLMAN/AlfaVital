@@ -60,16 +60,9 @@ export default function WhyUs() {
       <div className="max-w-6xl mx-auto px-4">
         {/* Encabezado */}
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 bg-surface-dark border border-surface-muted rounded-full text-xs font-mono text-ink-secondary">
-            <Sparkles className="w-3.5 h-3.5 text-focus-dark" />
-            <span>LA DIFERENCIA ESTÁ EN LOS DETALLES</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-ink-primary tracking-tight">
             ¿Por qué elegir AlfaVital?
           </h2>
-          <p className="text-sm md:text-base text-ink-secondary leading-relaxed max-w-2xl mx-auto">
-            Elegir a AlfaVital como tu fisioterapeuta significa elegir profesionalismo, calidez y resultados reales a través de procedimientos basados de forma informada y responsable.
-          </p>
         </div>
 
         {/* Hilera de Razones con Íconos Grandes y Líneas Divisorias Elegantes */}
@@ -85,20 +78,17 @@ export default function WhyUs() {
                 transition={{ duration: 0.5, delay: index * 0.08 }}
                 className="flex flex-col items-center text-center px-4 pt-6 lg:pt-0 space-y-4"
               >
-                {/* Ícono grande y limpio */}
-                <div className="p-3.5 rounded-2xl bg-focus/25 border border-focus-dark/30 text-ink-primary mb-1">
-                  <Icon className="w-9 h-9 stroke-[1.6] text-ink-primary" />
-                </div>
 
                 {/* Título centrado */}
-                <h3 className="text-base font-semibold text-ink-primary leading-tight px-1">
+                <h3 className="text-base font-semibold text-ink-primary leading-tight px-2">
                   {feature.title}
                 </h3>
 
                 {/* Descripción concisa */}
-                <p className="text-xs text-ink-secondary leading-relaxed max-w-xs">
+                <p className="text-xs text-ink-secondary leading-relaxed space-y-4">
                   {feature.description}
                 </p>
+                  <br/>
               </motion.div>
             );
           })}
@@ -116,10 +106,6 @@ export default function WhyUs() {
           <div className="absolute -top-20 -right-20 w-64 h-64 ambient-glow-cool pointer-events-none rounded-full blur-2xl -z-0" />
 
           <div className="space-y-3 max-w-xl relative z-10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-focus/40 border border-focus-dark/40 rounded-full text-xs font-mono text-ink-primary">
-              <Gift className="w-3.5 h-3.5 text-ink-primary" />
-              <span>OFERTA COMERCIAL DE BIENVENIDA</span>
-            </div>
             <h3 className="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">
               ¿Listo para empezar tu recuperación?
             </h3>

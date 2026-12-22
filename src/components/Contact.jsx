@@ -59,10 +59,6 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto px-4">
         {/* Encabezado */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 bg-surface-dark border border-surface-muted rounded-full text-xs font-mono text-ink-secondary">
-            <Sparkles className="w-3.5 h-3.5 text-focus-dark" />
-            <span>CANALES DIRECTOS DE COMUNICACIÓN</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-ink-primary tracking-tight">
             Contáctanos
           </h2>
@@ -88,22 +84,16 @@ export default function Contact() {
               >
                 <div>
                   {/* Ícono e Insignia */}
-                  <div className="flex items-center justify-between mb-5">
+                  <div className="flex items-center gap-4 shrink-0">
                     <div className="w-12 h-12 rounded-nordic bg-focus/40 border border-focus-dark/50 flex items-center justify-center text-ink-primary group-hover:scale-105 group-hover:bg-focus transition-all">
                       <Icon className="w-6 h-6 text-ink-primary" />
                     </div>
-                    <span className="text-[11px] font-mono px-2.5 py-1 bg-surface-dark border border-surface-muted rounded-full text-ink-muted">
-                      {channel.badge}
-                    </span>
+                      {/* Títulos del canal */}
+                      <h3 className="text-lg font-semibold text-ink-primary mb-1">
+                          {channel.title}
+                      </h3>
                   </div>
-
-                  {/* Títulos del canal */}
-                  <h3 className="text-lg font-semibold text-ink-primary mb-1">
-                    {channel.title}
-                  </h3>
-                  <span className="block text-xs font-mono font-medium text-focus-dark mb-3">
-                    {channel.detail}
-                  </span>
+                    <br/>
 
                   {/* Descripción */}
                   <p className="text-xs md:text-sm text-ink-secondary leading-relaxed mb-6">
@@ -136,11 +126,6 @@ export default function Contact() {
         <div className="nordic-card p-6 md:p-8 bg-surface-dark/60 border border-surface-muted flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="flex flex-col sm:flex-row items-center gap-4 text-xs md:text-sm text-ink-secondary">
             <div className="flex items-center gap-2">
-              <PhoneCall className="w-4 h-4 text-focus-dark" />
-              <span className="font-mono text-ink-primary font-medium">310 2386802</span>
-            </div>
-            <span className="hidden sm:inline text-surface-muted">|</span>
-            <div className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-focus-dark" />
               <span className="font-mono text-ink-primary font-medium">fisioalfavital@gmail.com</span>
             </div>
@@ -156,10 +141,6 @@ export default function Contact() {
               <span className="hover:underline">Carrera 104a #76-19 Bogotá - Barrio Garces Navas</span>
             </a>
           </div>
-
-          <span className="text-xs font-mono text-ink-muted">
-            Respuesta promedio: &lt; 1 hora
-          </span>
         </div>
       </div>
     </section>

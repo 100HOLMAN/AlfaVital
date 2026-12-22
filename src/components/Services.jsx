@@ -169,10 +169,6 @@ export default function Services({ onSelectService }) {
       <div className="max-w-6xl mx-auto px-4">
         {/* Encabezado */}
         <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-surface-dark border border-surface-muted rounded-full text-xs font-mono text-ink-secondary">
-            <Sparkles className="w-3.5 h-3.5 text-focus-dark" />
-            <span>NUESTROS SERVICIOS ESPECIALIZADOS</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-ink-primary tracking-tight">
             Cuidado Terapéutico Personalizado
           </h2>
@@ -181,7 +177,7 @@ export default function Services({ onSelectService }) {
           </p>
         </div>
 
-        {/* Cuadrícula adaptable: 1 col en móvil, 2 col en tablet (md), 3 col en escritorio (lg) */}
+        {/* Cuadricula adaptable: 1 col en móvil, 2 col en tablet (md), 3 col en escritorio (lg) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {servicesData.map((service, index) => {
             const Icon = service.icon;
@@ -196,35 +192,24 @@ export default function Services({ onSelectService }) {
                 onClick={() => onSelectService(service)}
               >
                 <div>
-                  {/* Ícono y Categoría */}
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="w-12 h-12 rounded-nordic bg-focus/40 border border-focus-dark/50 flex items-center justify-center text-ink-primary group-hover:scale-105 group-hover:bg-focus transition-all">
-                      <Icon className="w-6 h-6 text-ink-primary" />
+                    {/* Ícono y Categoría */}
+                    <div className="flex items-center mb-4 gap-4">
+                        <div className="w-12 h-12 rounded-nordic bg-focus/40 border border-focus-dark/50 flex items-center justify-center text-ink-primary group-hover:scale-105 group-hover:bg-focus transition-all shrink-0">
+                            <Icon className="w-6 h-6 text-ink-primary" />
+                        </div>
+                        <div>
+                            {/* Título */}
+                            <h3 className="text-lg font-semibold text-ink-primary mb-2 group-hover:text-ink-primary transition-colors">
+                                {service.title}
+                            </h3>
+                        </div>
                     </div>
-                    <span className="text-[11px] font-mono px-2.5 py-1 bg-surface-dark border border-surface-muted rounded-full text-ink-muted">
-                      {service.category}
-                    </span>
-                  </div>
 
-                  {/* Título */}
-                  <h3 className="text-lg font-semibold text-ink-primary mb-2 group-hover:text-ink-primary transition-colors">
-                    {service.title}
-                  </h3>
 
                   {/* Descripción corta */}
                   <p className="text-xs md:text-sm text-ink-secondary leading-relaxed mb-6">
                     {service.shortDesc}
                   </p>
-
-                  {/* Lista de beneficios clave */}
-                  <ul className="space-y-2 mb-6 border-t border-surface-muted/60 pt-4">
-                    {service.benefits.slice(0, 3).map((benefit, i) => (
-                      <li key={i} className="flex items-start gap-2 text-xs text-ink-secondary">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-focus-dark flex-shrink-0 mt-0.5" />
-                        <span>{benefit}</span>
-                      </li>
-                    ))}
-                  </ul>
                 </div>
 
                 {/* Enlace de acción de la tarjeta */}

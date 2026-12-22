@@ -14,25 +14,8 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
-          {/* Columna izquierda: Información y contenido */}
+          {/* Columna izquierda: Informacion y contenido */}
           <div className="lg:col-span-7 space-y-8 text-left">
-            {/* Insignia de disponibilidad */}
-            <motion.div
-              initial={{ opacity: 0, y: -15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: 'easeOut' }}
-              className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-surface-light border border-surface-muted shadow-sm"
-            >
-              <span className="relative flex h-2.5 w-2.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
-              </span>
-              <span className="text-xs font-mono font-medium text-ink-primary">
-                Disponibilidad según agenda · Atención en consultorio y a domicilio
-              </span>
-            </motion.div>
-
-            {/* Título H1 con eslogan */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -41,7 +24,7 @@ export default function Hero() {
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink-primary tracking-tight leading-[1.15]">
                 Volver al movimiento, <br />
-                <span className="bg-gradient-to-r from-brand-blue via-brand-cyan to-brand-navy bg-clip-text text-transparent">
+                <span className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink-primary tracking-tight leading-[1.15]">
                   volver a vivir.
                 </span>
               </h1>
@@ -88,7 +71,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <h4 className="text-xs font-semibold text-ink-primary">Atención Versátil</h4>
-                  <p className="text-[11px] text-ink-muted">Consultorio & a domicilio</p>
+                  <p className="text-[11px] text-ink-muted">Consultorio &  Domicilio</p>
                 </div>
               </div>
 
@@ -98,7 +81,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <h4 className="text-xs font-semibold text-ink-primary">Enfoque Integral</h4>
-                  <p className="text-[11px] text-ink-muted">Rehabilitación especializada</p>
+                  <p className="text-[11px] text-ink-muted">Rehabilitación</p>
                 </div>
               </div>
 
@@ -148,13 +131,11 @@ export default function Hero() {
                   {/* Ficha Resumen de Credenciales Clave */}
                   <div className="pt-2.5 border-t border-surface-muted/70 space-y-1.5 text-xs font-sans">
                     <div className="flex items-center gap-2 text-ink-primary font-semibold">
-                      <Award className="w-4 h-4 text-focus-dark flex-shrink-0" />
                       <span>Fisioterapeuta - Universidad de Boyacá</span>
                     </div>
 
                     <div className="flex items-center justify-between gap-2 pt-0.5">
                       <div className="flex items-center gap-2 text-ink-secondary text-[11px]">
-                        <Clock className="w-3.5 h-3.5 text-focus-dark flex-shrink-0" />
                         <span>+5 años de experiencia en Fisioterapia</span>
                       </div>
                     </div>

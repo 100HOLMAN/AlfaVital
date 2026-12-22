@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { 
+import {
   ArrowLeft, 
   Calendar, 
   Clock, 
@@ -25,7 +25,7 @@ export default function ServiceDetail({ service, onBack }) {
       transition={{ duration: 0.4 }}
       className="py-12 md:py-20 relative"
     >
-      {/* Botón para regresar */}
+      {/* Boton para regresar */}
       <button
         onClick={onBack}
         className="inline-flex items-center gap-2 px-4 py-2 mb-8 text-xs font-semibold text-ink-primary bg-surface-light border border-surface-muted rounded-lg hover:bg-surface-dark hover:border-focus-dark transition-all shadow-sm"
@@ -46,9 +46,6 @@ export default function ServiceDetail({ service, onBack }) {
                 <Icon className="w-7 h-7 text-ink-primary" />
               </div>
               <div>
-                <span className="text-xs font-mono px-3 py-1 bg-surface-dark border border-surface-muted rounded-full text-ink-muted">
-                  {service.category}
-                </span>
                 <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-ink-primary mt-1 tracking-tight">
                   {service.title}
                 </h1>
@@ -56,7 +53,7 @@ export default function ServiceDetail({ service, onBack }) {
             </div>
 
             <div className="flex items-center gap-3 font-mono text-xs text-ink-muted bg-surface/80 px-4 py-2 rounded-lg border border-surface-muted">
-              <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-1.5">
                 <Clock className="w-4 h-4 text-focus-dark" />
                 <span>{fullDetail.duration}</span>
               </div>
@@ -79,13 +76,12 @@ export default function ServiceDetail({ service, onBack }) {
           {/* Etapas del proceso */}
           <div className="mb-10">
             <h3 className="text-lg font-semibold text-ink-primary mb-4 flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-focus-dark" />
               <span>Procedimiento y Fases del Tratamiento</span>
             </h3>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {fullDetail.process.map((p, index) => (
-                <div 
+                <div
                   key={index}
                   className="p-5 bg-surface rounded-nordic border border-surface-muted flex flex-col justify-between"
                 >

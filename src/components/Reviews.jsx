@@ -57,16 +57,9 @@ export default function Reviews() {
       <div className="max-w-6xl mx-auto px-4">
         {/* Encabezado */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 bg-surface-dark border border-surface-muted rounded-full text-xs font-mono text-ink-secondary">
-            <Sparkles className="w-3.5 h-3.5 text-focus-dark" />
-            <span>TESTIMONIOS & FICHA DE GOOGLE BUSINESS</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-ink-primary tracking-tight">
             Lo que dicen nuestros pacientes
           </h2>
-          <p className="text-sm md:text-base text-ink-secondary leading-relaxed">
-            Opiniones reales de pacientes que han vivido la experiencia AlfaVital y han recuperado su bienestar físico.
-          </p>
 
           {/* Barra de resumen de calificación */}
           <div className="inline-flex items-center justify-center gap-3 pt-2">
@@ -75,9 +68,6 @@ export default function Reviews() {
                 <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
               ))}
             </div>
-            <span className="text-xs font-mono font-semibold text-ink-primary">
-              5.0 / 5.0 (7 opiniones en Google)
-            </span>
           </div>
         </div>
 
@@ -131,11 +121,6 @@ export default function Reviews() {
                 </p>
               </div>
 
-              {/* Pie de página de la tarjeta */}
-              <div className="mt-6 pt-3 border-t border-surface-muted/50 flex items-center justify-between text-[11px] font-mono text-ink-muted">
-                <span>Reseña de Google</span>
-                <Quote className="w-4 h-4 text-surface-muted group-hover:text-focus-dark transition-colors" />
-              </div>
             </motion.div>
           ))}
         </div>
@@ -149,10 +134,6 @@ export default function Reviews() {
           className="nordic-card p-8 md:p-12 relative overflow-hidden text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-8 border border-focus-dark/40 shadow-soft-elevation bg-gradient-to-r from-surface-light via-surface to-surface-dark"
         >
           <div className="space-y-3 max-w-xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-focus/40 border border-focus-dark/40 rounded-full text-xs font-mono text-ink-primary">
-              <MessageSquare className="w-3.5 h-3.5 text-ink-primary" />
-              <span>TU OPINIÓN ES MUY IMPORTANTE</span>
-            </div>
             <h3 className="text-2xl sm:text-3xl font-bold text-ink-primary tracking-tight">
               ¿Ya fuiste atendido en AlfaVital?
             </h3>
